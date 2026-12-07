@@ -1,4 +1,4 @@
-const WHATSAPP_NUMBER = "523324640820";
+const WHATSAPP_NUMBER = "523329189152";
 const CUSTOMER_KEY = "gold-dogs-customer";
 const CART_KEY = "gold-dogs-cart-v2";
 const PENDING_SENT_ORDER_KEY = "gold-dogs-pending-sent-order-v2";
