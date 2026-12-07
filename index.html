@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="facebook-domain-verification" content="lx2awokiu8hgz3nlpjtc2ge5atzf73" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gold Dogs | Menú</title>
+    <meta
+      name="description"
+      content="Menú digital de Gold Dogs: hot dogs premium 100% res, burgers, pollo, acompañamientos y bebidas."
+    />
+    <meta name="theme-color" content="#080706" />
+    <meta property="og:title" content="Gold Dogs | Menú" />
+    <meta
+      property="og:description"
+      content="Dogos, burgers, pollo, acompañamientos y bebidas con sello premium."
+    />
+    <meta property="og:image" content="/gold-dogs-logo-2026.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gold Dogs | Menú" />
+    <meta
+      name="twitter:description"
+      content="Dogos, burgers, pollo, acompañamientos y bebidas con sello premium."
+    />
+    <meta name="twitter:image" content="/gold-dogs-logo-2026.jpg" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="preload" as="image" href="/gold-dogs-logo-2026.jpg" />
+    <link rel="preload" as="image" href="/gold-dogs-food-board.jpg" />
+    <link rel="stylesheet" href="/styles.css?v=20260914-1" />
+    <script src="/app.js?v=20260913-7" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="logo-card">
+            <img src="/gold-dogs-logo-2026.jpg" alt="Gold Dogs" />
+          </div>
+          <span class="kicker">Gold Dogs Premium 100% res — Burgers — Wings — Botanas y más</span>
+          <h1>Menú Gold Dogs</h1>
+          <p>
+            Elige, personaliza y manda tu pedido completo. Nosotros confirmamos
+            por WhatsApp el tiempo estimado.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu">Ver menú</a>
+            <a href="#pedido">Armar pedido</a>
+          </div>
+        </div>
+        <button
+          class="hero-photo"
+          id="heroRecommended"
+          type="button"
+          aria-label="Ver producto recomendado King Supreme"
+        >
+          <img src="/gold-dogs-food-board.jpg" alt="" />
+          <div>
+            <span>Recomendado</span>
+            <strong>King Supreme</strong>
+          </div>
+        </button>
+      </section>
+
+      <section class="toolbar" id="menu">
+        <label class="search">
+          <span>Buscar</span>
+          <input
+            id="search"
+            autocomplete="off"
+            placeholder="Buscar dogo, burger, papas..."
+            type="search"
+          />
+        </label>
+        <nav class="categories" aria-label="Categorías del menú" id="categories"></nav>
+      </section>
+
+      <section class="menu">
+        <div class="section-head">
+          <span id="activeLabel">Dogs individuales</span>
+          <h2 id="activeDescription">El clásico Gold Dogs para una persona.</h2>
+        </div>
+        <div class="grid" id="menuGrid"></div>
+        <p class="empty" id="emptyState" hidden>
+          No encontré ese producto. Prueba con bacon, burger, papas o coca.
+        </p>
+      </section>
+
+      <aside class="order-bar" id="pedido">
+        <div>
+          <span>Tu pedido</span>
+          <strong id="orderCount">Sin productos</strong>
+        </div>
+        <div>
+          <span>Total</span>
+          <strong id="orderTotal">$0</strong>
+        </div>
+        <a id="sendWhatsapp" aria-disabled="true" href="#pedido">Agrega productos</a>
+        <button id="newOrder" type="button" hidden>Nuevo pedido</button>
+      </aside>
+    </main>
+  </body>
+</html>
